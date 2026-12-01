@@ -4,9 +4,9 @@ Windows modding toolkit for Street Racing Syndicate.
 
 ## Download
 
-[Download Mod Tool.zip](https://github.com/Robert-Iulian/mod-tool/releases/latest/download/Mod.Tool.zip)
+[Download MOD TOOL.rar](https://github.com/Robert-Iulian/mod-tool/releases/latest/download/MOD.TOOL.rar)
 
-Download the ZIP attachment from Releases, then extract the complete Mod Tool folder. Start `Mod Tool.exe` and choose your own game and output folders.
+Download the RAR attachment from Releases, then extract the complete Mod Tool folder. Start `Mod Tool.exe` and choose your own game and output folders.
 
 ## Requirements
 
